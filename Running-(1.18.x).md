@@ -34,3 +34,20 @@ decompiler 'net.fabricmc:cfr:0.9.3'
 
 
 ```
+
+Before adding to build.gradle, add this to settings.gradle
+```gradle
+
+pluginManagement {
+    repositories {
+        maven {
+            name = 'Enriquitomc'
+            url = 'http://repositoryenriquitomc.sgvsh.ml/repo/'
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+
+```
