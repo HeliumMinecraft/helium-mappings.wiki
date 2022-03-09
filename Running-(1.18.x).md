@@ -3,7 +3,7 @@
 
 Add this to build.gradle
 
-```groovy
+```gradle
 
 plugins{
 
