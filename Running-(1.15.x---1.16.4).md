@@ -44,6 +44,7 @@ mappings 'de.oceanlabs.mcp:mcp_config:VERSION'
 
 remapper 'net.minecraftforge:ForgeAutoRenamingTool:0.1.17'
 decompiler 'net.fabricmc:cfr:0.9.3'
+patcher 'MCPFixer:MCPFixer:0.0.1-SNAPSHOT'
 
 }
 
