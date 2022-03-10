@@ -37,8 +37,8 @@ id 'net.enriquitomc.mods.sulfur' version 0.2.3
 }
 
 dependencies{
-//Java 8
-java 'com.oracle.java:java-rt:1.8-250'
+
+
 //Replace VERSION for MCP's version
 mappings 'de.oceanlabs.mcp:mcp_config:VERSION'
 
