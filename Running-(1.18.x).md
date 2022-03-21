@@ -43,7 +43,14 @@ pluginManagement {
         maven {
             name = 'Enriquitomc'
             url = 'http://repositoryenriquitomc.sgvsh.ml/repo/'
+
         }
+maven{
+
+name= 'Vitra'
+url = 'http://vitraproject.ml/maven2/'
+
+}
         mavenCentral()
         gradlePluginPortal()
     }
